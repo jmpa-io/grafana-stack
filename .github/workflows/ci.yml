@@ -40,7 +40,7 @@ jobs:
   post-to-slack:
     needs: [lint]
     if: always()
-    uses: jmpa-io/pipelines/.github/workflows/99-post-to-slack.yml@90a34c98a450537894ca1fb8d7543818e49debfa # v1.0.0
+    uses: jmpa-io/pipelines/.github/workflows/99-post-to-slack.yml@a4ac3dcdff69ac080fe8eea835f92a2b1fabac1c # v1.1.0
     with:
       needs: ${{ toJSON(needs) }}
     secrets:
