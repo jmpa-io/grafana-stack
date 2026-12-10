@@ -54,7 +54,7 @@ services:
 
   # probes the public sites for uptime, latency and TLS expiry. scraped by the `blackbox-sites` job in prometheus.yml.
   blackbox-exporter:
-    image: prom/blackbox-exporter:v0.29.1
+    image: prom/blackbox-exporter:v0.30.0
     container_name: blackbox-exporter
     command:
       - --config.file=/etc/blackbox/config.yml
